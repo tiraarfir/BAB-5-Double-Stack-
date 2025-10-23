@@ -1,0 +1,17 @@
+Mulai
+
+Periksa apakah TOP1 == MAX - 1
+
+Jika ya, tampilkan pesan “Stack1 Penuh” dan proses berhenti
+
+Jika tidak, lanjut ke langkah 3
+
+Inputkan data yang akan dimasukkan ke Stack1
+
+Tambahkan nilai TOP1 dengan 1 (TOP1 = TOP1 + 1)
+
+Simpan data ke posisi STACK1[TOP1]
+
+Kembali ke langkah 3 jika ingin menambah data lagi
+
+Selesai

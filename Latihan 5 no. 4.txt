@@ -1,0 +1,12 @@
+4. Algoritma Mengambil Isi Stack1 (POP1) dan Mencetak ke Layar
+
+Algoritma:
+
+Selama TOP1 >= 0, lakukan langkah berikut:
+a. Ambil data dari posisi TOP1.
+b. Cetak data ke layar.
+c. Kurangi nilai TOP1 dengan 1.
+
+Jika TOP1 < 0, tampilkan pesan “Stack1 Kosong”.
+
+Selesai.

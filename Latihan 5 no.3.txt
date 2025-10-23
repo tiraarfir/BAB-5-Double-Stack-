@@ -1,0 +1,10 @@
+3. Ciri Double Stack
+
+a. Penuh:
+Kondisi penuh terjadi jika TOP1 + 1 == TOP2. Artinya ruang antara Stack1 dan Stack2 sudah habis, sehingga keduanya tidak bisa diisi lagi.
+
+b. Bisa diisi lagi:
+Kondisi ini terjadi jika TOP1 + 1 < TOP2. Artinya masih ada ruang kosong di antara Stack1 dan Stack2 untuk menyimpan data baru.
+
+c. Kosong:
+Kedua stack kosong jika TOP1 == -1 dan TOP2 == MAX. Artinya belum ada data sama sekali di Stack1 maupun Stack2.

@@ -1,0 +1,15 @@
+b. Menghapus isi Stack1 (POP1)
+
+Algoritma:
+
+Periksa apakah Stack1 kosong.
+
+Jika kosong, tampilkan pesan "Stack1 Kosong".
+
+Jika tidak kosong, ambil data dari posisi TOP1.
+
+Turunkan nilai TOP1 satu langkah.
+
+Tampilkan data yang diambil.
+
+Selesai.

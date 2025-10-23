@@ -1,0 +1,17 @@
+Mulai
+
+Periksa apakah TOP1 == -1
+
+Jika ya, tampilkan pesan “Stack1 Kosong” dan proses berhenti
+
+Jika tidak, lanjut ke langkah 3
+
+Ambil data dari STACK1[TOP1]
+
+Kurangi nilai TOP1 dengan 1 (TOP1 = TOP1 - 1)
+
+Cetak data yang dihapus
+
+Kembali ke langkah 2 jika ingin menghapus lagi
+
+Selesai

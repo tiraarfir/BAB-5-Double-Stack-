@@ -1,0 +1,15 @@
+d. Menghapus isi Stack2 (POP2)
+
+Algoritma:
+
+Periksa apakah Stack2 kosong.
+
+Jika kosong, tampilkan pesan "Stack2 Kosong".
+
+Jika tidak kosong, ambil data dari posisi TOP2.
+
+Turunkan nilai TOP2 satu langkah.
+
+Tampilkan data yang diambil.
+
+Selesai.

@@ -1,0 +1,12 @@
+5. Algoritma Mengambil Isi Stack2 (POP2) dan Mencetak ke Layar
+
+Algoritma:
+
+Selama TOP2 < MAX, lakukan langkah berikut:
+a. Ambil data dari posisi TOP2.
+b. Cetak data ke layar.
+c. Tambah nilai TOP2 dengan 1.
+
+Jika TOP2 == MAX, tampilkan pesan “Stack2 Kosong”.
+
+Selesai.

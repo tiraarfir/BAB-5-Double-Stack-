@@ -1,0 +1,13 @@
+c. Mengisi Stack2 (PUSH2)
+
+Algoritma:
+
+Periksa apakah Stack2 penuh.
+
+Jika penuh, tampilkan pesan "Stack2 Penuh".
+
+Jika belum penuh, naikkan nilai TOP2 satu langkah.
+
+Simpan data baru ke posisi TOP2.
+
+Selesai.
